@@ -1,0 +1,7 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+# raw dataset is large (~48 MB); download it separately into data/
+data/*.csv
+data/*.zip
